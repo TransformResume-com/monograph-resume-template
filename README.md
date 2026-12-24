@@ -10,6 +10,14 @@
 
 A one-page A4 resume for machine learning, data and research engineers, and for software engineers who publish. A serif name and section headings sit over a clean sans body, with a single deep violet accent, fine hairlines under the headings, a compact publications list with right-aligned years, and grouped skills. No photo, and it reads well in black and white.
 
+## Who this is for
+
+A one-page A4 resume for machine learning, data and research engineers, and for software engineers who publish.
+
+## Keywords
+
+Monograph resume template, Monograph resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
